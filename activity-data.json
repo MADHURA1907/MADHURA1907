@@ -2,10 +2,6 @@
   "username": "MADHURA1907",
   "days": [
     {
-      "date": "2026-09-19",
-      "count": 1
-    },
-    {
       "date": "2026-09-20",
       "count": 11
     },
@@ -360,9 +356,13 @@
     {
       "date": "2026-12-17",
       "count": 1
+    },
+    {
+      "date": "2026-12-18",
+      "count": 0
     }
   ],
-  "total": 199,
-  "activeDays": 87,
+  "total": 198,
+  "activeDays": 86,
   "peak": 17
 }
