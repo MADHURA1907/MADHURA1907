@@ -359,10 +359,10 @@
     },
     {
       "date": "2026-12-31",
-      "count": 0
+      "count": 2
     }
   ],
-  "total": 164,
-  "activeDays": 82,
+  "total": 166,
+  "activeDays": 83,
   "peak": 12
 }
